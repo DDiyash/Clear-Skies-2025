@@ -1,0 +1,243 @@
+
+
+
+.app-container {
+  text-align: center;
+}
+
+.map-sidebar-container {
+  display: flex;
+}
+
+.sidebar {
+  width: 30%;
+  padding: 10px;
+  background-color: white;
+  margin-right: 80px;
+  border-top-right-radius: 15px;
+  border-bottom-right-radius: 15px;
+  opacity: 0.8;
+  text-align: center;
+  
+}
+
+.sidebar-content{
+  color: black;
+  font-size: 25px;
+}
+
+h1{
+  color: white;
+  font-size: 40px;
+}
+
+h3{
+  color: white;
+}
+
+.reset-btn{
+  background-color: #FF7A30;
+  margin-left: 10px;
+  margin-right: 10px;
+  color: white;
+  margin-bottom: 10px;
+  border: 0;
+  padding: 10px;
+  border-radius: 5px;
+  font-weight: 600;
+  font-size: 16px;
+}
+.reset-btn:hover {
+  background-color: #bd330a;
+}
+
+.route-opt {
+  margin-top: 5px;
+  margin-bottom: 8px;
+  padding: 5px;
+  background-color: #fff;   /* default */
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.route-opt.best {
+  background-color: #d0f0c0;  /* highlight best route */
+  border-color: #4caf50;
+}
+
+.route-btn {
+  padding: 10px 16px;
+  margin-bottom: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  background-color: #3498db;
+  color: white;
+}
+
+.route-btn:disabled {
+  background-color: #607387;
+  cursor: pointer;
+}
+
+.route-btn:hover {
+  background-color: #607387;
+}
+
+.dashboard{
+  background-color: white;
+  border-radius: 15px;
+  opacity: 0.8;
+  margin-left: 80px;
+  margin-right: 80px;
+  padding: 20px;
+  margin-top: 50px;
+}
+
+.controls-section h3 { 
+  margin-bottom: 10px;
+  color: black;
+  margin-bottom: 20px;
+}
+
+
+.section-container{
+  opacity:1;
+}
+.seasonal {
+  margin-top: 50px;
+}
+
+.exposure {
+  margin-top: 50px;
+}
+
+.scenario {
+  margin-top: 50px;
+}
+
+/* Card container */
+.scenario, .exposure {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 24px;
+  margin: 20px auto;
+  max-width: 600px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+/* Titles */
+.scenario h2, .exposure h2 {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+  color: #2c3e50;
+}
+
+/* Dropdown and button */
+.scenario select, .exposure select {
+  padding: 8px 12px;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  margin: 10px 0;
+}
+
+.exposure button {
+  margin-left: 10px;
+  padding: 8px 16px;
+  background: #3498db;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.exposure button:hover {
+  background: #2c80b4;
+}
+
+/* Results text */
+.scenario p, .exposure p {
+  margin-top: 15px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #34495e;
+}
+
+/* Container styling */
+/* src/Dashboard.css */
+
+/* Generic card-like container for sections */
+.section-container {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 24px 28px;
+  margin: 30px auto;
+  /*max-width: 1100px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);*/
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.section-container:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+/* Headings */
+.section-container h2 {
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 20px;
+}
+
+.section-container h3 {
+  text-align: center;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #444;
+  margin-bottom: 12px;
+}
+
+/* Controls (HistoricalTrends dropdown) */
+.controls-section {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.controls-section select {
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  background-color: #f9f9f9;
+  transition: border 0.2s, box-shadow 0.2s;
+}
+
+.controls-section select:hover {
+  border-color: #666;
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.08);
+}
+
+/* Plotly charts wrapper 
+.section-container .js-plotly-plot {
+  margin-top: 15px;
+  margin-bottom: 10px;
+}*/
+
+/* Seasonal patterns bar chart spacing */
+.section-container .bar {
+  border-radius: 6px;
+}
+
